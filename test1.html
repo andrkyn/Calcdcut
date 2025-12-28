@@ -1,0 +1,32 @@
+</head><!DOCTYPE html>
+<html lang="ru">
+ <h2>Conv cut</h2>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <title>Hsp</title>
+
+    <script>
+      function addition() {
+        var a = parseInt(document.getElementById("a").value);
+        var b = parseInt(document.getElementById("b").value);
+
+        if (isNaN(a) == true) a = 0;
+        if (isNaN(b) == true) b = 0;
+
+        var c = a/2+b;
+             document.getElementById("result").innerHTML = a + " + " + b + " = " + c;
+      }
+    </script>
+  </head>
+  <body>
+    <form>
+       <label>dгр: </label>
+       <input id="a" type="text" value="1" /><br />
+      <label>D</label>
+      <input id="b" type="text" value="1" /><br />
+      <input type="button" value="Resultat" onclick="addition();" /><br />
+    </form>
+    <div id="result"></div>
+  </body>
+</html>

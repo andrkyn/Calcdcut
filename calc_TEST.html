@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Conv cut</h2>
+
+<p>Value in this table:</p>
+
+<p>
+  <label>value1</label>
+  <input id="inputPounds" type="number" placeholder="value1" oninput="weightConverter(this.value)" onchange="weightConverter(this.value)">
+</p>
+<p>
+  <label>Hfg:</label>
+  <input id="inputPounds" type="number" placeholder="Hfg" oninput="weightConverter(this.value)" onchange="weightConverter(this.value)">
+</p>
+<p>Result: <span id="outputOunces"></span></p>
+
+<script>
+function weightConverter(valNum) {
+document.getElementById("outputOunces").innerHTML=valNum*2;
+}
+</script>
+</body>
+</html>
